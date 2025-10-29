@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เกมขับรถเก็บกล่องพัสดุ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+        
+        <div class="stats-panel">
+            <div>พลังชีวิต: <span id="lives">3</span></div>
+            <div>คะแนน: <span id="score">0</span></div>
+            <div>เวลา: <span id="time">0</span> วินาที</div>
+        </div>
+        
+        <div class="record-panel">
+            <div>สถิติเก่า:</div>
+            <div>คะแนน: <span id="bestScore">0</span></div>
+            <div>เวลา: <span id="bestTime">0</span> วินาที</div>
+        </div>
+        
+        <div id="startScreen" class="screen">
+            <h1>เกมขับรถเก็บกล่องพัสดุ</h1>
+            <p>ใช้ปุ่มลูกศรซ้าย-ขวา เพื่อขยับรถ</p>
+            <p>หลบก้อนหินและเก็บกล่องพัสดุ!</p>
+            <p>กดปุ่ม 'ESC' เพื่อหยุดเกมชั่วคราว</p>
+            <button id="startButton">เริ่มเกม</button>
+        </div>
+        
+        <div id="gameOverScreen" class="screen hidden">
+            <h1>Game Over</h1>
+            <p>คะแนนที่ได้: <span id="finalScore">0</span></p>
+            <p>เวลาที่ใช้: <span id="finalTime">0</span> วินาที</p>
+            <div id="newRecordMessage" class="new-record hidden">New Record!</div>
+            <button id="restartButton">เล่นอีกครั้ง</button>
+        </div>
+        
+        <div id="pauseScreen" class="screen hidden">
+            <h1>หยุดชั่วคราว (Paused)</h1>
+            <p>กดปุ่ม 'ESC' หรือคลิก 'เล่นต่อ' เพื่อกลับสู่เกม</p>
+            <button id="resumeButton">เล่นต่อ</button>
+        </div>
+    </div>
+    
+    <div class="instructions">
+        <p>ใช้ปุ่ม <strong>ลูกศรซ้าย</strong> และ <strong>ลูกศรขวา</strong> เพื่อขับรถ</p>
+        <p>หลีกเลี่ยงก้อนหิน และเก็บกล่องพัสดุ กด <strong>ESC</strong> เพื่อหลุดชั่วคราว</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
